@@ -1,0 +1,7 @@
+url: "https://github.com/zhubaohi/dsh-qwen38-compaction-fix"
+name: "zhubaohi/dsh-qwen38-compaction-fix"
+category: "model"
+tarball: "https://github.com/zhubaohi/dsh-qwen38-compaction-fix/releases/latest/download/dsh-qwen38-compaction-fix-1.0.0.tgz"
+description:
+  en: "Stop a local qwen3.8-27b gateway from burning the compaction output budget on xhigh thinking: stamps reasoning_effort off onto compaction and session-title LLM calls (qwen3.8-27b only), with dedicated sampling settings and a max_tokens floor."
+  zh: "防止本地 qwen3.8-27b 网关在压缩上下文时因 xhigh 思考烧掉输出 token 预算：仅对 qwen3.8-27b 的压缩与会话标题 LLM 调用写入 reasoning_effort off，并附带专用采样参数与 max_tokens 下限。"
