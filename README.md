@@ -684,7 +684,7 @@ A listing isn't permanent either: entries whose repos go away, stop being mainta
 - [xiaozhe7772222/dsh-opencode-zen](https://github.com/xiaozhe7772222/dsh-opencode-zen) - Zero-cost access to 6 free large models. No registration, no recharge, 6 free models built-in, multi-key rotation and rate-limit backoff.
 - [ZChenW/dsh-codex-switch](https://github.com/ZChenW/dsh-codex-switch) - Connects ChatGPT accounts through OAuth, switches among them manually or automatically, and adds Codex models with usage limits to DeepSeek Harness.
 - [zeng6125-rgb/dsh-llm-retry-settings](https://github.com/zeng6125-rgb/dsh-llm-retry-settings) - Settings card to tune the DSH LLM auto-retry policy (retry count, backoff, jitter) live from Settings → General.
-- [zhubaohi/dsh-qwen38-compaction-fix](https://github.com/zhubaohi/dsh-qwen38-compaction-fix) - Stop a local qwen3.8-27b gateway from burning the compaction output budget on xhigh thinking: stamps reasoning_effort off onto compaction and session-title LLM calls (qwen3.8-27b only), with dedicated sampling settings and a max_tokens floor.
+- [zhubaohi/dsh-qwen38-compaction-fix](https://github.com/zhubaohi/dsh-qwen38-compaction-fix) - Fixes the 'summarization truncated at the token cap' compaction failure on local qwen3.8-27b gateways: xhigh thinking burns the entire output budget before a conclusion, so this plugin disables thinking for compaction-only and applies the model's non-thinking sampling parameters (model id must match the models allow-list).
 
 ### Identity & Communication
 

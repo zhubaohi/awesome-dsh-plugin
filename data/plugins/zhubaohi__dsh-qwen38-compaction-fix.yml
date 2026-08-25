@@ -1,7 +1,7 @@
 url: "https://github.com/zhubaohi/dsh-qwen38-compaction-fix"
 name: "zhubaohi/dsh-qwen38-compaction-fix"
 category: "model"
-tarball: "https://github.com/zhubaohi/dsh-qwen38-compaction-fix/releases/latest/download/dsh-qwen38-compaction-fix-1.0.0.tgz"
+tarball: "https://github.com/zhubaohi/dsh-qwen38-compaction-fix/releases/latest/download/dsh-qwen38-compaction-fix-1.0.1.tgz"
 description:
-  en: "Stop a local qwen3.8-27b gateway from burning the compaction output budget on xhigh thinking: stamps reasoning_effort off onto compaction and session-title LLM calls (qwen3.8-27b only), with dedicated sampling settings and a max_tokens floor."
-  zh: "防止本地 qwen3.8-27b 网关在压缩上下文时因 xhigh 思考烧掉输出 token 预算：仅对 qwen3.8-27b 的压缩与会话标题 LLM 调用写入 reasoning_effort off，并附带专用采样参数与 max_tokens 下限。"
+  en: "Fixes the 'summarization truncated at the token cap' compaction failure on local qwen3.8-27b gateways: xhigh thinking burns the entire output budget before a conclusion, so this plugin disables thinking for compaction-only and applies the model's non-thinking sampling parameters (model id must match the models allow-list)."
+  zh: "修复本地 qwen3.8-27b 网关压缩上下文时出现“summarization truncated at the token cap”（xhigh 思考耗尽输出预算、摘要截断）的问题：仅在压缩调用上关闭思考，并套用模型非思考模式的推荐采样参数（模型 id 必须匹配 models 白名单）。"
